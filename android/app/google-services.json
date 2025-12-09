@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "60030464048",
+    "project_id": "analiyse",
+    "storage_bucket": "analiyse.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:60030464048:android:13a25caee1cc2e95dfbdf5",
+        "android_client_info": {
+          "package_name": "com.example.analise"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDgKZRB9PBuA6vNXWQw0J9PlheTOoN3mqg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
